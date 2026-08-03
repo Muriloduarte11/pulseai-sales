@@ -1,0 +1,16 @@
+PUBLICAR COM GITHUB DESKTOP
+
+1. Extraia este projeto para uma pasta definitiva.
+2. Abra o GitHub Desktop e entre na sua conta.
+3. Clique em File > Add local repository.
+4. Selecione esta pasta do projeto.
+5. Caso apareça que a pasta ainda não é um repositório Git, clique em
+   "create a repository".
+6. Use o nome sugerido da pasta, mantenha a branch principal como main e
+   confirme a criação.
+7. Clique em Publish repository.
+8. Desmarque "Keep this code private" para deixá-lo público.
+9. Confirme em Publish repository.
+
+Não envie o arquivo ZIP ao GitHub. Publique a pasta extraída.
+Não adicione arquivos .env com senhas ou chaves de API.
